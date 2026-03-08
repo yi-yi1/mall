@@ -1,0 +1,21 @@
+//样式工具文件
+
+//主题颜色
+@primary: #1baeae;
+
+//宽 高
+.wh(@weight; @height) {
+  width: @weight;
+  height: @height;
+}
+// flex`布局：两端对齐s
+.fj(@type: space-between) {
+  display:
+    flex;
+  justify-content: @type;
+}
+
+//盒模型
+.boxSizing(){
+  box-sizing: border-box;
+}
